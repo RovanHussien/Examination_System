@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Examination System - Registration</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="split-card">
+        <div class="visual-side">
+            <div class="brand-header">
+                <div class="brand-logo">ExamPortal</div>
+                <span class="exam-badge">Online Testing</span>
+            </div>
+
+            <div class="hero-content">
+                <h1>Online Exam</h1>
+                <p>
+                    Create your student profile to solve your exams online
+                    , and view instant results.
+                </p>
+            </div>
+        </div>
+
+        <div class="form-side">
+            <div class="form-inner">
+                <div class="form-header">
+                    <h2>Welcome to ExamPortal.</h2>
+                    <p>Let's help you get started with your registration.</p>
+                </div>
+
+                <form id="registerForm" novalidate>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" name="firstName" placeholder="First Name"
+                                onblur="this.dispatchEvent(new Event('input'))" required />
+                            <span id="firstNameError" class="error-msg"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" name="lastName" placeholder="Last Name"
+                                onblur="this.dispatchEvent(new Event('input'))" required />
+                            <span id="lastNameError" class="error-msg"></span>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="example@gmail.com"
+                                onblur="this.dispatchEvent(new Event('input'))" required />
+                            <span id="emailError" class="error-msg"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="Min. 8 characters"
+                                onblur="this.dispatchEvent(new Event('input'))" required />
+                            <span id="passwordError" class="error-msg"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword"
+                                placeholder="Confirm Password" onblur="this.dispatchEvent(new Event('input'))"
+                                required />
+                            <span id="rePasswordError" class="error-msg"></span>
+                        </div>
+                    </div>
+
+                    <input type="submit" class="btn-primary" value="Sign Up" />
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="register.js" type="module"></script>
+</body>
+
+</html>
