@@ -274,3 +274,51 @@ body {
     max-width: 100%;
   }
 }
+
+
+/* ============================= */
+/* Validation Styles */
+/* ============================= */
+
+/* Invalid input */
+.form-group input.invalid {
+  border-color: var(--danger-red);
+  background-color: #fffafa;
+}
+
+.form-group input.invalid:focus {
+  border-color: var(--danger-red);
+  box-shadow: 0 0 0 4px rgba(231, 76, 60, 0.12);
+}
+
+/* Valid input - keep original design */
+.form-group input.valid {
+  border-color: var(--border-input);
+  background-color: #fcfcfe;
+  box-shadow: none;
+}
+
+/* Field error messages */
+.error-msg {
+  color: var(--danger-red);
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-top: 6px;
+  min-height: 18px;
+  display: block;
+}
+
+/* General login error */
+.login-error {
+  display: block;
+  color: var(--danger-red);
+  background-color: #fff0ef;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.login-error:not(:empty) {
+  padding: 12px;
+}

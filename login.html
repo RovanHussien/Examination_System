@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Examination System - Login</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="split-card">
+        <div class="visual-side">
+            <div class="brand-header">
+                <div class="brand-logo">ExamPortal</div>
+                <span class="exam-badge">Online Testing</span>
+            </div>
+
+            <div class="hero-content">
+                <h1>Welcome Back!</h1>
+                <p>
+                    Continue your learning journey.
+                    Log in to access your exams and view your results.
+                </p>
+            </div>
+        </div>
+
+        <div class="form-side">
+            <div class="form-inner">
+
+                <div class="form-header">
+                    <h2>Welcome Back.</h2>
+                    <p>Enter your credentials to access your account.</p>
+                </div>
+
+                <form id="loginForm" novalidate>
+
+                    <div class="form-grid">
+
+                        <div class="form-group full-width">
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="example@gmail.com"
+                                required
+                            />
+                            <span id="emailError" class="error-msg"></span>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="password">Password</label>
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Enter your password"
+                                required
+                            />
+                            <span id="passwordError" class="error-msg"></span>
+                        </div>
+
+                    </div>
+
+                    <span id="loginError" class="login-error"></span>
+
+                    <button type="submit" class="btn-primary">
+                        Log In
+                    </button>
+
+                </form>
+
+                <p class="register-link">
+                    Don't have an account?
+                    <a href="registration.html">Sign Up</a>
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="register.js" type="module"></script>
+</body>
+
+</html>
