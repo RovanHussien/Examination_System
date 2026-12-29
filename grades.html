@@ -27,34 +27,6 @@
     </div>
   </main>
 
-  <script>
-    const raw = sessionStorage.getItem("examResult");
-    if (!raw) {
-      location.replace("exam.html");
-    } else {
-      const r = JSON.parse(raw);
-
-      document.getElementById("resultMsg").textContent =
-        `Well done, ${r.fullName}! You submitted before time ended.`;
-
-      document.getElementById("scorePct").textContent = `${r.scorePct}%`;
-      document.getElementById("correctCount").textContent = `${r.correct} / ${r.total}`;
-      document.getElementById("answeredCount").textContent = `${r.answered} / ${r.total}`;
-
-      const m = Math.floor(r.elapsedSeconds / 60);
-      const s = String(r.elapsedSeconds % 60).padStart(2, "0");
-      document.getElementById("timeUsed").textContent = `${m}:${s}`;
-
-      const ring = document.getElementById("scoreRing");
-      const color = r.scorePct >= 50 ? "var(--success-green)" : "var(--danger-red)";
-      ring.style.background = `conic-gradient(${color} ${r.scorePct}%, #e9ecf7 ${r.scorePct}% 100%)`;
-
-      if (r.scorePct < 50) {
-        const icon = document.getElementById("resultIcon");
-        icon.className = "result-icon bad";
-        icon.textContent = "!";
-      }
-    }
-  </script>
+  <script src="grades.js" defer></script>
 </body>
 </html>
