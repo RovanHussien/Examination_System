@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 if (localStorage.getItem('isRegistered') === 'true') {
     window.location.replace('login.html');
 }

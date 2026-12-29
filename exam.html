@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Examination · Exam Hall</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="exam-body">
+  <header class="exam-topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span>Examination System</span>
+    </div>
+
+    <div class="timer-wrap" aria-live="polite">
+      <span class="timer-label">Time left</span>
+      <span id="timer" class="timer">--:--</span>
+    </div>
+
+    <div class="user-chip" id="userChip" hidden>
+      <span class="avatar" id="avatar">?</span>
+      <span id="userName">Student</span>
+    </div>
+  </header>
+
+  <div class="progress-track" role="progressbar" aria-label="Exam time remaining">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <main class="exam-layout">
+    <section class="question-panel" aria-labelledby="questionText">
+      <div class="question-meta">
+        <span class="pill" id="questionCounter">Question 1 of 8</span>
+        <span class="pill pill-muted" id="answeredCount">0 answered</span>
+      </div>
+
+      <h1 id="questionText" class="question-text">Loading question…</h1>
+
+      <div id="choices" class="choices" role="radiogroup" aria-labelledby="questionText"></div>
+
+      <div class="question-actions">
+        <button id="prevBtn" class="btn btn-ghost" type="button">← Previous</button>
+        <div class="pager" id="pager" aria-label="Question numbers"></div>
+        <button id="nextBtn" class="btn btn-primary" type="button">Next →</button>
+      </div>
+
+      <div class="mark-row">
+        <button id="markBtn" class="btn btn-mark" type="button" aria-pressed="false">
+          ★ Mark question
+        </button>
+        <span class="hint">Shortcuts: ← → navigate · 1–4 answer · M mark</span>
+      </div>
+
+      <button id="submitBtn" class="btn btn-submit" type="button">Submit exam</button>
+    </section>
+
+       <!-- Right side: question number squares + flags -->
+    <aside class="nav-grid-panel" aria-labelledby="navTitle">
+      <div class="nav-grid-head">
+        <h2 id="navTitle">Questions</h2>
+        <span class="count-badge" id="flaggedCount">0 flagged</span>
+      </div>
+
+      <div class="nav-grid" id="navGrid" role="navigation" aria-label="Question navigator"></div>
+
+      <div class="nav-legend">
+        <span><i class="lg-current"></i>Current</span>
+        <span><i class="lg-answered"></i>Answered</span>
+        <span><i class="lg-flagged"></i>Flagged</span>
+        <span><i class="lg-empty"></i>Unanswered</span>
+      </div>
+    </aside>
+  </main>
+
+  <div class="modal-backdrop" id="confirmModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+      <h3 id="confirmTitle">Submit exam?</h3>
+      <p id="confirmText"></p>
+      <div class="modal-actions">
+        <button id="cancelSubmit" class="btn btn-ghost" type="button">Keep working</button>
+        <button id="confirmSubmit" class="btn btn-submit" type="button">Submit now</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="exam.js" defer></script>
+</body>
+</html>
