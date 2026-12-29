@@ -32,50 +32,6 @@
     </div>
   </main>
 
-  <script>
-    (function () {
-      const raw = sessionStorage.getItem("examResult");
-
-      // Safety: if no result data, send back to exam
-      if (!raw) {
-        window.location.replace("exam.html");
-        return;
-      }
-
-      let r;
-      try {
-        r = JSON.parse(raw);
-      } catch {
-        window.location.replace("exam.html");
-        return;
-      }
-
-      // If somehow reached with a "submitted" result, show grades instead
-      if (r.reason && r.reason !== "timeout") {
-        window.location.replace("grades.html");
-        return;
-      }
-
-      const name = (r.fullName || "Student").trim();
-
-      // PDF requirement 4a: timeout message using first + last name
-      document.getElementById("timeoutMsg").textContent =
-        `Sorry, ${name}. The exam time has ended before you submitted, ` +
-        `so your answers have been submitted automatically.`;
-
-      document.getElementById("answeredCount").textContent =
-        `${r.answered ?? 0} / ${r.total ?? 0}`;
-      document.getElementById("flaggedCount").textContent =
-        `${r.flagged ?? 0}`;
-
-      const secs = Number(r.elapsedSeconds || 0);
-      const m = Math.floor(secs / 60);
-      const s = String(secs % 60).padStart(2, "0");
-      document.getElementById("timeUsed").textContent = `${m}:${s}`;
-
-      // Clear result so a refresh doesn't re-show a stale timeout
-      sessionStorage.removeItem("examResult");
-    })();
-  </script>
+  <script src="timeout.js" defer></script>
 </body>
 </html>
