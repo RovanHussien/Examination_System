@@ -23,7 +23,15 @@
         <div><dt>Time used</dt><dd id="timeUsed">0:00</dd></div>
       </dl>
 
-      <a class="btn btn-primary result-btn" href="login.html">Back to sign in</a>
+      <div class="result-actions">
+        <button id="dashboardBtn" class="btn btn-primary" type="button">Back to Dashboard</button>
+        <button id="logoutBtn" class="btn btn-ghost" type="button">Logout</button>
+      </div>
+
+      <section class="review-section" aria-labelledby="reviewTitle">
+        <h2 id="reviewTitle">Answers Review</h2>
+        <div id="reviewList" class="review-list"></div>
+      </section>
     </div>
   </main>
 

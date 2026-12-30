@@ -849,7 +849,7 @@ body {
 }
 
 .result-card {
-  width: min(560px, 100%);
+  width: min(920pxpx, 100%);
   background: var(--surface-white);
   border: 1px solid var(--border-input);
   border-radius: 24px;
@@ -926,7 +926,8 @@ body {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 12px;
-  margin-bottom: 28px;
+  max-width: 560px;
+  margin: 0 auto 28px;
 }
 
 .result-stats > div {
@@ -1119,6 +1120,98 @@ body {
   border-radius: 3px;
   display: inline-block;
   font-style: normal;
+}
+
+.result-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.result-card .btn-ghost {
+  background: var(--surface-white);
+  border-color: var(--border-input);
+  color: var(--text-body);
+}
+
+.result-card .btn-ghost:hover {
+  border-color: var(--primary-soft);
+  color: var(--primary-indigo);
+  background: #fbfbff;
+}
+
+.review-section {
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border-input);
+  text-align: left;
+}
+
+.review-section h2 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--text-heading);
+  margin-bottom: 14px;
+}
+
+.review-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.review-card {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #fafbff;
+  border: 1px solid var(--border-input);
+  border-left: 4px solid var(--border-input);
+}
+
+.review-card.is-correct    { border-left-color: var(--success-green); }
+.review-card.is-wrong      { border-left-color: var(--danger-red); }
+.review-card.is-unanswered { border-left-color: var(--warning-amber); }
+
+.review-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.review-badge { font-weight: 700; }
+.review-badge.is-correct    { color: var(--success-green); }
+.review-badge.is-wrong      { color: var(--danger-red); }
+.review-badge.is-unanswered { color: var(--warning-amber); }
+
+.review-q {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--text-heading);
+  margin-bottom: 6px;
+  line-height: 1.45;
+}
+
+.review-ans,
+.review-correct {
+  font-size: 0.88rem;
+  color: var(--text-body);
+  margin: 3px 0;
+}
+
+.review-correct {
+  color: #1d8f57;
+}
+
+@media (max-width: 768px) {
+  .review-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 .nav-legend .lg-current   { background: var(--primary-indigo); }
