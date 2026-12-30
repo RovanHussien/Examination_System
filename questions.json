@@ -1,0 +1,284 @@
+[
+  {
+    "id": 1,
+    "category": "HTML",
+    "type": "mcq",
+    "text": "Which HTML tag is used to define the largest heading?",
+    "answers": [
+      { "text": "<heading>", "isCorrect": false },
+      { "text": "<h6>", "isCorrect": false },
+      { "text": "<h1>", "isCorrect": true },
+      { "text": "<head>", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 2,
+    "category": "HTML",
+    "type": "mcq",
+    "text": "Which attribute provides alternative text for an image if it cannot be displayed?",
+    "answers": [
+      { "text": "title", "isCorrect": false },
+      { "text": "alt", "isCorrect": true },
+      { "text": "src", "isCorrect": false },
+      { "text": "href", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 3,
+    "category": "HTML",
+    "type": "mcq",
+    "text": "Which HTML element is used to create a hyperlink?",
+    "answers": [
+      { "text": "<link>", "isCorrect": false },
+      { "text": "<a>", "isCorrect": true },
+      { "text": "<url>", "isCorrect": false },
+      { "text": "<href>", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 4,
+    "category": "HTML",
+    "type": "mcq",
+    "text": "Which input type is used to select a single option from a group of choices?",
+    "answers": [
+      { "text": "checkbox", "isCorrect": false },
+      { "text": "radio", "isCorrect": true },
+      { "text": "select", "isCorrect": false },
+      { "text": "toggle", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 5,
+    "category": "HTML",
+    "type": "mcq",
+    "text": "Which tag is used to define an unordered (bulleted) list?",
+    "answers": [
+      { "text": "<ol>", "isCorrect": false },
+      { "text": "<dl>", "isCorrect": false },
+      { "text": "<ul>", "isCorrect": true },
+      { "text": "<list>", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 6,
+    "category": "CSS",
+    "type": "mcq",
+    "text": "Which CSS property controls the text size?",
+    "answers": [
+      { "text": "text-style", "isCorrect": false },
+      { "text": "font-size", "isCorrect": true },
+      { "text": "text-size", "isCorrect": false },
+      { "text": "font-weight", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 7,
+    "category": "CSS",
+    "type": "mcq",
+    "text": "In CSS Flexbox, which property aligns items along the main axis?",
+    "answers": [
+      { "text": "align-items", "isCorrect": false },
+      { "text": "justify-content", "isCorrect": true },
+      { "text": "flex-wrap", "isCorrect": false },
+      { "text": "align-content", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 8,
+    "category": "CSS",
+    "type": "mcq",
+    "text": "Which CSS property makes an element stick to the viewport while scrolling?",
+    "answers": [
+      { "text": "position: relative", "isCorrect": false },
+      { "text": "position: absolute", "isCorrect": false },
+      { "text": "position: sticky", "isCorrect": true },
+      { "text": "position: static", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 9,
+    "category": "CSS",
+    "type": "mcq",
+    "text": "Which value of 'box-sizing' includes padding and border in the element's total width and height?",
+    "answers": [
+      { "text": "content-box", "isCorrect": false },
+      { "text": "padding-box", "isCorrect": false },
+      { "text": "border-box", "isCorrect": true },
+      { "text": "margin-box", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 10,
+    "category": "CSS",
+    "type": "mcq",
+    "text": "Which unit is relative to the font-size of the root (<html>) element?",
+    "answers": [
+      { "text": "em", "isCorrect": false },
+      { "text": "rem", "isCorrect": true },
+      { "text": "px", "isCorrect": false },
+      { "text": "vh", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 11,
+    "category": "JS",
+    "type": "mcq",
+    "text": "Which keyword declares a block-scoped variable that cannot be reassigned?",
+    "answers": [
+      { "text": "var", "isCorrect": false },
+      { "text": "let", "isCorrect": false },
+      { "text": "const", "isCorrect": true },
+      { "text": "static", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 12,
+    "category": "JS",
+    "type": "mcq",
+    "text": "What is the output of: typeof null in JavaScript?",
+    "answers": [
+      { "text": "\"null\"", "isCorrect": false },
+      { "text": "\"undefined\"", "isCorrect": false },
+      { "text": "\"object\"", "isCorrect": true },
+      { "text": "\"boolean\"", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 13,
+    "category": "JS",
+    "type": "mcq",
+    "text": "Which array method creates a new array by transforming every element?",
+    "answers": [
+      { "text": "forEach()", "isCorrect": false },
+      { "text": "map()", "isCorrect": true },
+      { "text": "filter()", "isCorrect": false },
+      { "text": "push()", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 14,
+    "category": "JS",
+    "type": "mcq",
+    "text": "Which method converts a JSON string into a JavaScript object?",
+    "answers": [
+      { "text": "JSON.stringify()", "isCorrect": false },
+      { "text": "JSON.parse()", "isCorrect": true },
+      { "text": "JSON.convert()", "isCorrect": false },
+      { "text": "JSON.toObject()", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 15,
+    "category": "JS",
+    "type": "mcq",
+    "text": "Which DOM method returns the first element that matches a CSS selector?",
+    "answers": [
+      { "text": "document.getElementById()", "isCorrect": false },
+      { "text": "document.querySelectorAll()", "isCorrect": false },
+      { "text": "document.querySelector()", "isCorrect": true },
+      { "text": "document.getElementsByClassName()", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 16,
+    "category": "JS",
+    "type": "mcq",
+    "text": "What does 'localStorage' store data as?",
+    "answers": [
+      { "text": "Binary buffers", "isCorrect": false },
+      { "text": "Key-value pairs of strings", "isCorrect": true },
+      { "text": "SQL tables", "isCorrect": false },
+      { "text": "JavaScript objects directly", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 17,
+    "category": "HTML",
+    "type": "tf",
+    "text": "True or False: The <section> and <article> tags are semantic HTML5 elements.",
+    "answers": [
+      { "text": "True", "isCorrect": true },
+      { "text": "False", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 18,
+    "category": "HTML",
+    "type": "tf",
+    "text": "True or False: An HTML <div> element is an inline element by default.",
+    "answers": [
+      { "text": "True", "isCorrect": false },
+      { "text": "False", "isCorrect": true }
+    ]
+  },
+  {
+    "id": 19,
+    "category": "HTML",
+    "type": "tf",
+    "text": "True or False: The 'id' attribute must be unique within an HTML document.",
+    "answers": [
+      { "text": "True", "isCorrect": true },
+      { "text": "False", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 20,
+    "category": "CSS",
+    "type": "tf",
+    "text": "True or False: In the CSS Box Model, 'padding' is outside the element's border.",
+    "answers": [
+      { "text": "True", "isCorrect": false },
+      { "text": "False", "isCorrect": true }
+    ]
+  },
+  {
+    "id": 21,
+    "category": "CSS",
+    "type": "tf",
+    "text": "True or False: An ID selector (#header) has higher specificity than a class selector (.header).",
+    "answers": [
+      { "text": "True", "isCorrect": true },
+      { "text": "False", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 22,
+    "category": "CSS",
+    "type": "tf",
+    "text": "True or False: 'display: none' hides an element while still reserving its space in the layout.",
+    "answers": [
+      { "text": "True", "isCorrect": false },
+      { "text": "False", "isCorrect": true }
+    ]
+  },
+  {
+    "id": 23,
+    "category": "JS",
+    "type": "tf",
+    "text": "True or False: The '===' operator checks both value and data type.",
+    "answers": [
+      { "text": "True", "isCorrect": true },
+      { "text": "False", "isCorrect": false }
+    ]
+  },
+  {
+    "id": 24,
+    "category": "JS",
+    "type": "tf",
+    "text": "True or False: Data stored in 'sessionStorage' persists even after the browser tab is closed.",
+    "answers": [
+      { "text": "True", "isCorrect": false },
+      { "text": "False", "isCorrect": true }
+    ]
+  },
+  {
+    "id": 25,
+    "category": "JS",
+    "type": "tf",
+    "text": "True or False: Arrow functions have their own 'this' binding.",
+    "answers": [
+      { "text": "True", "isCorrect": false },
+      { "text": "False", "isCorrect": true }
+    ]
+  }
+]

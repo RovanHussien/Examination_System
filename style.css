@@ -832,6 +832,13 @@ body {
   color: #fff;
   box-shadow: 0 6px 16px rgba(46, 204, 113, 0.3);
 }
+.question-panel .btn-submit:disabled {
+  background: #cbd5e1;
+  color: #64748b;
+  box-shadow: none;
+  opacity: 1;
+  cursor: not-allowed;
+}
 
 /* ========================================================= */
 /* ============  RESULT / TIMEOUT PAGE  ==================== */
@@ -1570,4 +1577,176 @@ body {
 .btn-logout:focus-visible {
   outline: 2px solid var(--primary-periwinkle);
   outline-offset: 2px;
+}
+
+/* ========================================================= */
+/* ============  DARK MODE & THEME TOGGLE  ================= */
+/* ========================================================= */
+
+.theme-toggle-btn {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  z-index: 999;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-input);
+  background: var(--surface-white);
+  color: var(--text-heading);
+  font-size: 1.2rem;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+  transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.theme-toggle-btn:hover {
+  transform: scale(1.08);
+  border-color: var(--primary-periwinkle);
+}
+
+/* Override Variables in Dark Mode */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #0f111a;
+  --surface-white: #181b28;
+  --primary-light-tint: #232742;
+  --text-heading: #f1f5f9;
+  --text-body: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-input: #2c3149;
+}
+
+[data-theme="dark"] body {
+  background: var(--bg-page);
+  color: var(--text-heading);
+}
+
+[data-theme="dark"] .exam-body,
+[data-theme="dark"] .dashboard-body,
+[data-theme="dark"] .result-wrap {
+  background:
+    radial-gradient(1000px 480px at 8% -12%, rgba(108, 114, 232, 0.12) 0%, transparent 62%),
+    radial-gradient(900px 420px at 108% 0%, rgba(245, 166, 35, 0.06) 0%, transparent 55%),
+    var(--bg-page);
+}
+
+[data-theme="dark"] .exam-topbar,
+[data-theme="dark"] .dashboard-topbar {
+  background: rgba(24, 27, 40, 0.9);
+  border-bottom-color: var(--border-input);
+}
+
+[data-theme="dark"] .exam-topbar .brand,
+[data-theme="dark"] .dashboard-topbar .brand-logo {
+  color: var(--text-heading);
+}
+
+[data-theme="dark"] .form-group input,
+[data-theme="dark"] .choice,
+[data-theme="dark"] .nav-square,
+[data-theme="dark"] .dash-card,
+[data-theme="dark"] .rule-list li,
+[data-theme="dark"] .profile-list > div,
+[data-theme="dark"] .result-stats > div,
+[data-theme="dark"] .review-card,
+[data-theme="dark"] .pill-muted {
+  background-color: #1f2335;
+  border-color: var(--border-input);
+  color: var(--text-heading);
+}
+
+[data-theme="dark"] .split-card,
+[data-theme="dark"] .form-side {
+  background-color: var(--bg-page);
+}
+
+[data-theme="dark"] .form-group input::placeholder {
+  color: var(--text-muted);
+}
+
+[data-theme="dark"] .visual-side {
+  background-image:
+    linear-gradient(180deg, rgba(15, 17, 26, 0.72), rgba(15, 17, 26, 0.38)),
+    url('student-reading.jpg');
+}
+
+[data-theme="dark"] .brand-logo,
+[data-theme="dark"] .hero-content h1,
+[data-theme="dark"] .hero-content p,
+[data-theme="dark"] .side-footer {
+  color: var(--text-heading);
+}
+
+[data-theme="dark"] .exam-badge,
+[data-theme="dark"] .side-footer {
+  background: rgba(24, 27, 40, 0.82);
+}
+
+[data-theme="dark"] .dashboard-hero {
+  background: linear-gradient(135deg, #1b1f32 0%, #20243a 55%, #29263a 100%);
+  border-color: var(--border-input);
+}
+
+[data-theme="dark"] .dashboard-hero .eyebrow {
+  background: rgba(31, 35, 53, 0.9);
+}
+
+[data-theme="dark"] .choice,
+[data-theme="dark"] .nav-square {
+  background-color: #1f2335;
+}
+
+[data-theme="dark"] .choice:hover,
+[data-theme="dark"] .nav-square:hover {
+  background-color: #272c44;
+}
+
+[data-theme="dark"] .choice.selected {
+  background: var(--primary-light-tint);
+  border-color: var(--primary-periwinkle);
+}
+
+[data-theme="dark"] .nav-square.answered:not(.current) {
+  background: #173629;
+  border-color: #286747;
+  color: #86efac;
+}
+
+[data-theme="dark"] .nav-square.flagged:not(.current),
+[data-theme="dark"] .count-badge {
+  background: #3a2d18;
+  border-color: #765722;
+  color: #fcd34d;
+}
+
+[data-theme="dark"] .nav-legend .lg-empty {
+  background: #1f2335;
+}
+
+[data-theme="dark"] .progress-track {
+  background: #25293e;
+}
+
+[data-theme="dark"] .score-ring {
+  background: conic-gradient(var(--primary-indigo) 0%, #2c3149 0% 100%);
+}
+
+[data-theme="dark"] .score-ring::before {
+  background: var(--surface-white);
+}
+
+[data-theme="dark"] .timer.warning {
+  color: #fbbf24;
+}
+
+[data-theme="dark"] .btn-logout:hover {
+  background: #321f27;
+}
+
+[data-theme="dark"] .question-panel .btn-submit:disabled {
+  background: #2c3149;
+  color: #94a3b8;
 }

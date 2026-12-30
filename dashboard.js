@@ -47,7 +47,10 @@
     // Start exam button
     const startBtn = document.getElementById("startBtn");
     startBtn?.addEventListener("click", () => {
-        // Mark that the user has explicitly started the exam (optional)
+        // Start a fresh attempt instead of restoring answers from a previous attempt.
+        sessionStorage.removeItem("examState");
+        sessionStorage.removeItem("examOrder");
+        sessionStorage.removeItem("examResult");
         sessionStorage.setItem("examStarted", "true");
         window.location.href = "exam.html";
     });

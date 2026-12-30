@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Examination · Exam Hall</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body class="exam-body">
   <header class="exam-topbar">
     <div class="brand">
@@ -51,10 +53,10 @@
         </button>
       </div>
 
-      <button id="submitBtn" class="btn btn-submit" type="button">Submit exam</button>
+      <button id="submitBtn" class="btn btn-submit" type="button" disabled>Submit exam</button>
     </section>
 
-       <!-- Right side: question number squares + flags -->
+    <!-- Right side: question number squares + flags -->
     <aside class="nav-grid-panel" aria-labelledby="navTitle">
       <div class="nav-grid-head">
         <h2 id="navTitle">Questions</h2>
@@ -83,6 +85,8 @@
     </div>
   </div>
 
-  <script  src="exam.js" defer></script>
+  <script src="exam.js" defer></script>
+  <script src="theme.js" defer></script>
 </body>
+
 </html>
