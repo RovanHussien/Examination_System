@@ -25,6 +25,13 @@ interface ExamState {
   finished: boolean;
 }
 
+interface ReviewItem {
+  questionText: string;
+  userAnswer: string | null;
+  correctAnswer: string;
+  isCorrect: boolean;
+}
+
 interface ExamResult {
   reason: "submitted" | "timeout";
   fullName: string;
@@ -34,6 +41,7 @@ interface ExamResult {
   answered: number;
   flagged: number;
   elapsedSeconds: number;
+  review: ReviewItem[];
 }
 
 // ---------- 1. Question / Answer objects ----------
@@ -470,13 +478,30 @@ function finish(reason: "submitted" | "timeout"): void {
   const fullName =
     `${user.firstName ?? ""} ${user.lastName ?? ""}`.trim() || "Student";
 
+  // let correct = 0;
+  // examQuestions.forEach((q) => {
+  //   const picked = state.selected[q.id];
+  //   if (picked !== undefined && q.answers[picked]?.isCorrect) correct++;
+  // });
+
   let correct = 0;
-  examQuestions.forEach((q) => {
+  const review: ReviewItem[] = examQuestions.map((q) => {
     const picked = state.selected[q.id];
-    if (picked !== undefined && q.answers[picked]?.isCorrect) correct++;
+    const pickedAns = picked !== undefined ? q.answers[picked] : undefined;
+    const correctAns = q.answers.find((a) => a.isCorrect);
+    const isCorrect = Boolean(pickedAns?.isCorrect);
+
+    if (isCorrect) correct++;
+
+    return {
+      questionText: q.text,
+      userAnswer: pickedAns ? pickedAns.text : null,
+      correctAnswer: correctAns ? correctAns.text : "",
+      isCorrect,
+    };
   });
 
-  const result: ExamResult = {
+   const result: ExamResult = {
     reason,
     fullName,
     correct,
@@ -485,6 +510,7 @@ function finish(reason: "submitted" | "timeout"): void {
     answered: Object.keys(state.selected).length,
     flagged: state.flagged.length,
     elapsedSeconds: Math.round((Date.now() - state.startedAt) / 1000),
+    review,
   };
 
   sessionStorage.setItem("examResult", JSON.stringify(result));
