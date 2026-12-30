@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard · ExamPortal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+
+  <header class="dashboard-topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-logo">ExamPortal</span>
+    </div>
+
+    <div class="user-chip" id="userChip">
+      <span class="avatar" id="avatar">?</span>
+      <span id="userName">Student</span>
+    </div>
+
+    <button id="logoutBtn" class="btn-logout" type="button" aria-label="Sign out">
+    <span aria-hidden="true">⏻</span> Sign out
+  </button>
+
+  </header>
+
+  <main class="dashboard-wrap">
+    <section class="dashboard-hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Student Dashboard</span>
+        <h1 id="greeting">Welcome back</h1>
+        <p id="greetingSub">
+          You're ready to begin. Review the details below and start when you feel prepared.
+        </p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-ring"></div>
+        <div class="art-ring ring-2"></div>
+        <div class="art-badge">📝</div>
+      </div>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="dash-card dash-main">
+        <h2>Exam overview</h2>
+        <p class="dash-lead">
+          This exam contains <strong id="qCount">8</strong> multiple-choice questions.
+          You'll have <strong id="durationLabel">10 minutes</strong> to complete it.
+        </p>
+
+        <ul class="rule-list">
+          <li><span class="rule-ico">⏱</span> The timer starts the moment you enter the exam.</li>
+          <li><span class="rule-ico">🚩</span> You can flag any question to review it later.</li>
+          <li><span class="rule-ico">🔀</span> Questions appear in a random order each attempt.</li>
+          <li><span class="rule-ico">✅</span> Submit before the timer ends to view your results.</li>
+          <li><span class="rule-ico">🔒</span> If time runs out, your current answers are submitted automatically.</li>
+        </ul>
+
+        <button id="startBtn" class="btn btn-primary start-btn" type="button">
+          Start Exam →
+        </button>
+      </article>
+
+      <aside class="dash-side">
+        <article class="dash-card dash-progress">
+          <h3>Your profile</h3>
+          <dl class="profile-list">
+            <div>
+              <dt>Name</dt>
+              <dd id="profileName">—</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd id="profileEmail">—</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="dash-card dash-tips">
+          <h3>Tips for success</h3>
+          <ul>
+            <li>Read each question carefully before selecting an answer.</li>
+            <li>Use the flag button to revisit uncertain questions.</li>
+            <li>Keep an eye on the timer at the top of the exam page.</li>
+          </ul>
+        </article>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="dashboard-footer">
+    <span>ExamPortal · Online Testing</span>
+  </footer>
+<script src="signout.js" defer></script>
+  <script src="dashboard.js" defer></script>
+</body>
+</html>

@@ -82,37 +82,45 @@ const QUESTIONS = [
         ],
     },
 ];
-const EXAM_DURATION_SECONDS = 10 * 60;
+const EXAM_DURATION_SECONDS = 5 * 60;
 const STORAGE_USER_KEY = "registeredUser";
 const REGISTERED_KEY = "isRegistered";
 const EXAM_STATE_KEY = "examState";
 const EXAM_ORDER_KEY = "examOrder";
-// ---------- 2. Guard ----------
+// ---------- 2. Guard: must be logged in ----------
 (function guard() {
-    const registered = localStorage.getItem(REGISTERED_KEY) === "true";
-    const rawUser = localStorage.getItem(STORAGE_USER_KEY);
-    if (!registered || !rawUser) {
+    const rawUser = localStorage.getItem(STORAGE_USER_KEY); // "user"
+    if (!rawUser) {
         window.location.replace("login.html");
         return;
     }
+    let user = {};
     try {
-        const user = JSON.parse(rawUser);
-        const nameEl = document.getElementById("userName");
-        const avatarEl = document.getElementById("avatar");
-        const chipEl = document.getElementById("userChip");
-        if (nameEl) {
-            nameEl.textContent =
-                `${user.firstName ?? ""} ${user.lastName ?? ""}`.trim() || "Student";
-        }
-        if (avatarEl) {
-            avatarEl.textContent = (user.firstName ?? "S").charAt(0).toUpperCase();
-        }
-        if (chipEl)
-            chipEl.hidden = false;
+        user = JSON.parse(rawUser);
     }
     catch {
+        localStorage.removeItem(STORAGE_USER_KEY);
         window.location.replace("login.html");
+        return;
     }
+    // Must look like a real logged-in user
+    if (!user.email || !user.firstName || !user.lastName) {
+        localStorage.removeItem(STORAGE_USER_KEY);
+        window.location.replace("login.html");
+        return;
+    }
+    const nameEl = document.getElementById("userName");
+    const avatarEl = document.getElementById("avatar");
+    const chipEl = document.getElementById("userChip");
+    if (nameEl) {
+        nameEl.textContent =
+            `${user.firstName} ${user.lastName}`.trim() || "Student";
+    }
+    if (avatarEl) {
+        avatarEl.textContent = user.firstName.charAt(0).toUpperCase();
+    }
+    if (chipEl)
+        chipEl.hidden = false;
 })();
 // ---------- 3. Shuffle ----------
 function shuffle(arr) {
