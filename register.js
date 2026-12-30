@@ -1,5 +1,4 @@
 "use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 if (localStorage.getItem('isRegistered') === 'true') {
     window.location.replace('login.html');
 }
@@ -112,3 +111,4 @@ registerForm.addEventListener('submit', async (e) => {
         window.location.replace('login.html');
     }
 });
+//# sourceMappingURL=register.js.map

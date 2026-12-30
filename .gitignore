@@ -1,0 +1,10 @@
+# TypeScript build artifacts
+*.d.ts
+*.d.ts.map
+*.js.map
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+node_modules/

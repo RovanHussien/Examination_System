@@ -40,3 +40,4 @@
         timeUsed.textContent = `${m}:${s}`;
     sessionStorage.removeItem("examResult");
 })();
+//# sourceMappingURL=timeout.js.map

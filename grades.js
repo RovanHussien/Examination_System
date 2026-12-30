@@ -56,3 +56,4 @@
     // Clear result so a refresh doesn't show stale data
     sessionStorage.removeItem("examResult");
 })();
+//# sourceMappingURL=grades.js.map

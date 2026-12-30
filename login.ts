@@ -141,7 +141,7 @@ loginForm.addEventListener('submit', async (e: Event) => {
                 })
             );
 
-            window.location.replace('dashboard.html');
+            window.location.replace('exam.html');
         } else {
             loginError.textContent = 'Incorrect email or password. Please try again.';
         }

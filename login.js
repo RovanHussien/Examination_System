@@ -103,7 +103,7 @@ loginForm.addEventListener('submit', async (e) => {
                 lastName: user.lastName,
                 email: user.email,
             }));
-            window.location.replace('dashboard.html');
+            window.location.replace('exam.html');
         }
         else {
             loginError.textContent = 'Incorrect email or password. Please try again.';
@@ -114,3 +114,4 @@ loginForm.addEventListener('submit', async (e) => {
         console.error('Login error:', error);
     }
 });
+//# sourceMappingURL=login.js.map

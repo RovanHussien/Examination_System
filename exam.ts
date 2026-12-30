@@ -121,7 +121,7 @@ const QUESTIONS: Question[] = [
 ];
 
 const EXAM_DURATION_SECONDS = 10 * 60;
-const STORAGE_USER_KEY = "user";
+const STORAGE_USER_KEY = "registeredUser";
 const REGISTERED_KEY = "isRegistered";
 const EXAM_STATE_KEY = "examState";
 const EXAM_ORDER_KEY = "examOrder";
